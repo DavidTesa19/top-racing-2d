@@ -1,0 +1,388 @@
+fileFormatVersion: 2
+guid: 57684e39e3eaccf4fa09a23ba5b87a28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8901833812982712177
+    second: Village House Old_BottomLayer_0
+  - first:
+      213: 1931464821116379821
+    second: Village House Old_BottomLayer_1
+  - first:
+      213: -1263279145525683247
+    second: Village House Old_BottomLayer_2
+  - first:
+      213: 9167172827294536901
+    second: Village House Old_BottomLayer_3
+  - first:
+      213: -5422008570640154835
+    second: Village House Old_BottomLayer_4
+  - first:
+      213: 2224683222904190895
+    second: Village House Old_BottomLayer_5
+  - first:
+      213: -8619650918868057226
+    second: Village House Old_BottomLayer_6
+  - first:
+      213: -6688650141317228793
+    second: Village House Old_BottomLayer_7
+  - first:
+      213: -6323908456065838679
+    second: Village House Old_BottomLayer_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_0
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1709
+        width: 1023
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177456060baa98b70800000000000000
+      internalID: 8901833812982712177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_1
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 524
+        width: 601
+        height: 1266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da22ece7501fdca10800000000000000
+      internalID: 1931464821116379821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_2
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 1711
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db58ce6f4ee77ee0800000000000000
+      internalID: -1263279145525683247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_3
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 1711
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4118ddd17583f70800000000000000
+      internalID: 9167172827294536901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_4
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 1711
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fbed99ee721c4b0800000000000000
+      internalID: -5422008570640154835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_5
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 1711
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7b9f6ba99afde10800000000000000
+      internalID: 2224683222904190895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_6
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 966
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673000d7829d06880800000000000000
+      internalID: -8619650918868057226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_7
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 572
+        width: 623
+        height: 460
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7079beb62242d23a0800000000000000
+      internalID: -6688650141317228793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Village House Old_BottomLayer_8
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 566
+        width: 151
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a15b14c3c6fc38a0800000000000000
+      internalID: -6323908456065838679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape:
+    - - {x: 232, y: 700}
+      - {x: -179, y: 696}
+      - {x: -178, y: 780}
+      - {x: -230, y: 780}
+      - {x: -229, y: 696}
+      - {x: -427, y: 704}
+      - {x: -429, y: 777}
+      - {x: -535, y: 776}
+      - {x: -565, y: 706}
+      - {x: -563, y: 780}
+      - {x: -614, y: 780}
+      - {x: -607, y: 708}
+      - {x: -760, y: 703}
+      - {x: -762, y: 681}
+      - {x: 238, y: 682}
+    - - {x: -300, y: 14}
+      - {x: -607, y: 8}
+      - {x: -610, y: -49}
+      - {x: -554, y: -35}
+      - {x: -409, y: -58}
+      - {x: -418, y: -251}
+      - {x: -470, y: -249}
+      - {x: -472, y: -274}
+      - {x: -301, y: -283}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Village House Old_BottomLayer_0: 8901833812982712177
+      Village House Old_BottomLayer_1: 1931464821116379821
+      Village House Old_BottomLayer_2: -1263279145525683247
+      Village House Old_BottomLayer_3: 9167172827294536901
+      Village House Old_BottomLayer_4: -5422008570640154835
+      Village House Old_BottomLayer_5: 2224683222904190895
+      Village House Old_BottomLayer_6: -8619650918868057226
+      Village House Old_BottomLayer_7: -6688650141317228793
+      Village House Old_BottomLayer_8: -6323908456065838679
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

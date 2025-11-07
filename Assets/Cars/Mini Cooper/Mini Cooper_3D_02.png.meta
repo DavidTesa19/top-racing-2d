@@ -1,0 +1,215 @@
+fileFormatVersion: 2
+guid: e8cf5c641d89dfd4185bdf3e9475a02d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3056194225748445884
+    second: Mini Cooper_3D_02_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mini Cooper_3D_02_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 0
+        width: 528
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 264, y: -344}
+        - {x: 264, y: 294}
+        - {x: 234, y: 512}
+        - {x: -165, y: 512}
+        - {x: -244, y: 398}
+        - {x: -264, y: 216}
+        - {x: -264, y: -294}
+        - {x: -251, y: -512}
+        - {x: 255, y: -512}
+      physicsShape:
+      - - {x: 178, y: -494}
+        - {x: 207, y: -479}
+        - {x: 226, y: -427}
+        - {x: 234.63397, y: -278.59082}
+        - {x: 226.67725, y: -249.53885}
+        - {x: 222.3747, y: -207.76324}
+        - {x: 223.81659, y: 99.36273}
+        - {x: 220.8631, y: 186.82544}
+        - {x: 230.63568, y: 215}
+        - {x: 231.52258, y: 311.3896}
+        - {x: 220.09668, y: 402.94257}
+        - {x: 196.61926, y: 446.7553}
+        - {x: 142.09668, y: 488.27795}
+        - {x: 126.29004, y: 500.70996}
+        - {x: 75, y: 512}
+        - {x: -72.90332, y: 510.14197}
+        - {x: -133.90942, y: 496.99396}
+        - {x: -171.87013, y: 470.12988}
+        - {x: -208.87012, y: 429.50446}
+        - {x: -225.80664, y: 390.14197}
+        - {x: -232.10219, y: 309.75256}
+        - {x: -232.63403, y: 229.36316}
+        - {x: -221.51585, y: 180.79224}
+        - {x: -226.33478, y: -246.77783}
+        - {x: -235.32275, y: -267.61658}
+        - {x: -236, y: -338}
+        - {x: -225, y: -436}
+        - {x: -205.87036, y: -481.3977}
+        - {x: -159.38622, y: -498.47266}
+        - {x: -108, y: -505}
+        - {x: 104, y: -505}
+      tessellationDetail: 0.103
+      bones: []
+      spriteID: 445f9a94b873695d0800000000000000
+      internalID: -3056194225748445884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape:
+    - - {x: -145, y: -498}
+      - {x: -5, y: -512}
+      - {x: 155, y: -500}
+      - {x: 197, y: -484}
+      - {x: 221, y: -440}
+      - {x: 228, y: -347}
+      - {x: 219, y: -249}
+      - {x: 220, y: 178}
+      - {x: 225, y: 389}
+      - {x: 194, y: 441}
+      - {x: 150, y: 483}
+      - {x: 134, y: 500}
+      - {x: -4, y: 511}
+      - {x: -129, y: 501}
+      - {x: -149, y: 479}
+      - {x: -201, y: 438}
+      - {x: -225, y: 385}
+      - {x: -225, y: -289}
+      - {x: -206, y: -475}
+    bones: []
+    spriteID: f1fb7d67c18e3ca4e92a47ba8c12bbf5
+    internalID: 256224113
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mini Cooper_3D_02_0: -3056194225748445884
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

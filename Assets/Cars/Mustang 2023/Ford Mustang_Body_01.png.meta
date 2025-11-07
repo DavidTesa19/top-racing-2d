@@ -1,0 +1,281 @@
+fileFormatVersion: 2
+guid: 13fc3df9b8ad8b5408003336e868cffc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -405095904095139460
+    second: Ford Mustang_Body_01_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ford Mustang_Body_01_0
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 6
+        width: 862
+        height: 2034
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798178eb6fc06af0800000000000000
+      internalID: -405095904095139460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape:
+    - - {x: 138, y: -992}
+      - {x: 309, y: -895}
+      - {x: 384, y: -675}
+      - {x: 368, y: -379}
+      - {x: 354, y: 835}
+      - {x: 177, y: 981}
+      - {x: -212, y: 964}
+      - {x: -362, y: 828}
+      - {x: -363, y: -326}
+      - {x: -386, y: -441}
+      - {x: -380, y: -702}
+      - {x: -331, y: -876}
+      - {x: -183, y: -989}
+    - - {x: -51, y: -760}
+      - {x: -52, y: -759}
+      - {x: -55, y: -759}
+      - {x: -56, y: -758}
+      - {x: -77, y: -758}
+      - {x: -78, y: -757}
+      - {x: -81, y: -757}
+      - {x: -82, y: -756}
+      - {x: -95, y: -756}
+      - {x: -96, y: -755}
+      - {x: -99, y: -755}
+      - {x: -100, y: -754}
+      - {x: -111, y: -754}
+      - {x: -112, y: -753}
+      - {x: -115, y: -753}
+      - {x: -116, y: -752}
+      - {x: -125, y: -752}
+      - {x: -126, y: -751}
+      - {x: -129, y: -751}
+      - {x: -130, y: -750}
+      - {x: -137, y: -750}
+      - {x: -138, y: -749}
+      - {x: -141, y: -749}
+      - {x: -142, y: -748}
+      - {x: -147, y: -748}
+      - {x: -148, y: -747}
+      - {x: -151, y: -747}
+      - {x: -155, y: -745}
+      - {x: -165, y: -744}
+      - {x: -166, y: -743}
+      - {x: -169, y: -743}
+      - {x: -170, y: -742}
+      - {x: -177, y: -741}
+      - {x: -180, y: -739}
+      - {x: -183, y: -739}
+      - {x: -187, y: -737}
+      - {x: -191, y: -737}
+      - {x: -194, y: -735}
+      - {x: -197, y: -735}
+      - {x: -199, y: -733}
+      - {x: -201, y: -733}
+      - {x: -204, y: -731}
+      - {x: -207, y: -731}
+      - {x: -209, y: -729}
+      - {x: -213, y: -729}
+      - {x: -215, y: -727}
+      - {x: -217, y: -727}
+      - {x: -219, y: -725}
+      - {x: -221, y: -725}
+      - {x: -224, y: -723}
+      - {x: -227, y: -723}
+      - {x: -229, y: -721}
+      - {x: -229, y: -720}
+      - {x: -230, y: -719}
+      - {x: 230, y: -719}
+      - {x: 229, y: -720}
+      - {x: 229, y: -721}
+      - {x: 227, y: -723}
+      - {x: 224, y: -723}
+      - {x: 221, y: -725}
+      - {x: 219, y: -725}
+      - {x: 217, y: -727}
+      - {x: 215, y: -727}
+      - {x: 213, y: -729}
+      - {x: 209, y: -729}
+      - {x: 207, y: -731}
+      - {x: 204, y: -731}
+      - {x: 201, y: -733}
+      - {x: 199, y: -733}
+      - {x: 197, y: -735}
+      - {x: 194, y: -735}
+      - {x: 191, y: -737}
+      - {x: 187, y: -737}
+      - {x: 183, y: -739}
+      - {x: 180, y: -739}
+      - {x: 177, y: -741}
+      - {x: 174, y: -741}
+      - {x: 173, y: -742}
+      - {x: 170, y: -742}
+      - {x: 169, y: -743}
+      - {x: 166, y: -743}
+      - {x: 165, y: -744}
+      - {x: 155, y: -745}
+      - {x: 151, y: -747}
+      - {x: 148, y: -747}
+      - {x: 147, y: -748}
+      - {x: 142, y: -748}
+      - {x: 141, y: -749}
+      - {x: 138, y: -749}
+      - {x: 137, y: -750}
+      - {x: 128, y: -750}
+      - {x: 127, y: -751}
+      - {x: 124, y: -751}
+      - {x: 123, y: -752}
+      - {x: 116, y: -752}
+      - {x: 115, y: -753}
+      - {x: 112, y: -753}
+      - {x: 111, y: -754}
+      - {x: 100, y: -754}
+      - {x: 99, y: -755}
+      - {x: 96, y: -755}
+      - {x: 95, y: -756}
+      - {x: 82, y: -756}
+      - {x: 81, y: -757}
+      - {x: 78, y: -757}
+      - {x: 77, y: -758}
+      - {x: 56, y: -758}
+      - {x: 55, y: -759}
+      - {x: 52, y: -759}
+      - {x: 51, y: -760}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 50896e64c145c3343a3ee935fbd39b19, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ford Mustang_Body_01_0: -405095904095139460
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

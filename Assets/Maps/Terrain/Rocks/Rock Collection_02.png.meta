@@ -1,0 +1,348 @@
+fileFormatVersion: 2
+guid: ed45e39ddddf7d742869bfb637ff4267
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mustang_Body_02_0
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1457
+        width: 670
+        height: 583
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03beb4f66c46edce0800000000000000
+      internalID: -1378553632495244496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock Collection_02_0
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1085
+        width: 631
+        height: 848
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 5, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c1eb98daf1b4b4384fc82bf309d019
+      internalID: 45812185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock Collection_02_1
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 668
+        width: 712
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a3a345c6049ee14e830ef95c04d0a59
+      internalID: 1172567446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock Collection_02_2
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 489
+        width: 522
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9880958d49d55644a9e6b664244ace5b
+      internalID: -892069943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock Collection_02_3
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 59
+        width: 695
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b4714de8d4b4749bb2a06f15d70407
+      internalID: 1652485512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock Collection_02_4
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 314
+        width: 486
+        height: 595
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24f5738b2cb82d4891af9aa9c1591f1
+      internalID: -192131874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape:
+    - - {x: -384, y: 679}
+      - {x: -379, y: 647}
+      - {x: -389, y: 588}
+      - {x: -343, y: 502}
+      - {x: -230, y: 495}
+      - {x: -202, y: 478}
+      - {x: -56, y: 490}
+      - {x: -9, y: 502}
+      - {x: 15, y: 536}
+      - {x: 98, y: 536}
+      - {x: 140, y: 603}
+      - {x: 187, y: 764}
+      - {x: 151, y: 810}
+      - {x: 103, y: 800}
+      - {x: 60, y: 822}
+      - {x: 13, y: 881}
+      - {x: -68, y: 908}
+      - {x: -139, y: 893}
+      - {x: -172, y: 870}
+      - {x: -195, y: 842}
+      - {x: -262, y: 829}
+      - {x: -317, y: 743}
+    - - {x: 908, y: 187}
+      - {x: 908, y: 673}
+      - {x: 897, y: 752}
+      - {x: 733, y: 801}
+      - {x: 532, y: 801}
+      - {x: 473, y: 767}
+      - {x: 346, y: 595}
+      - {x: 346, y: 497}
+      - {x: 593, y: 172}
+      - {x: 688, y: 67}
+      - {x: 854, y: 67}
+    - - {x: -352, y: 137}
+      - {x: -352, y: 338}
+      - {x: -720, y: 573}
+      - {x: -750, y: 584}
+      - {x: -807, y: 584}
+      - {x: -907, y: 430}
+      - {x: -943, y: 261}
+      - {x: -943, y: 179}
+      - {x: -678, y: 36}
+      - {x: -597, y: -6}
+      - {x: -423, y: -6}
+    - - {x: 344, y: 165}
+      - {x: 327, y: 171}
+      - {x: 68, y: 171}
+      - {x: -243, y: 130}
+      - {x: -325, y: -62}
+      - {x: -325, y: -217}
+      - {x: -297, y: -325}
+      - {x: 344, y: -325}
+    - - {x: -444, y: -460}
+      - {x: -408, y: -444}
+      - {x: -408, y: -258}
+      - {x: -498, y: -153}
+      - {x: -818, y: -153}
+      - {x: -818, y: -466}
+      - {x: -815, y: -489}
+      - {x: -633, y: -489}
+    - - {x: 680, y: -546}
+      - {x: 769, y: -370}
+      - {x: 769, y: -196}
+      - {x: 758, y: -155}
+      - {x: 598, y: -155}
+      - {x: 360, y: -305}
+      - {x: 360, y: -489}
+      - {x: 368, y: -632}
+      - {x: 384, y: -677}
+      - {x: 477, y: -677}
+    - - {x: 204, y: -700}
+      - {x: 204, y: -526}
+      - {x: 187, y: -474}
+      - {x: -70, y: -451}
+      - {x: -291, y: -451}
+      - {x: -390, y: -628}
+      - {x: -390, y: -675}
+      - {x: -355, y: -850}
+      - {x: -198, y: -899}
+      - {x: 91, y: -899}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mustang_Body_02_0: -1378553632495244496
+      Rock Collection_02_0: 45812185
+      Rock Collection_02_1: 1172567446
+      Rock Collection_02_2: -892069943
+      Rock Collection_02_3: 1652485512
+      Rock Collection_02_4: -192131874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

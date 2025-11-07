@@ -1,0 +1,263 @@
+fileFormatVersion: 2
+guid: 801b5efa9f46ac341b53195517136777
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mustang_Body_02_0
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 6
+        width: 862
+        height: 2034
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03beb4f66c46edce0800000000000000
+      internalID: -1378553632495244496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: 154, y: -472}
+      - {x: 198, y: -446}
+      - {x: 215, y: -417}
+      - {x: 213, y: -233}
+      - {x: 204, y: 393}
+      - {x: 175, y: 445}
+      - {x: 110, y: 483}
+      - {x: 1, y: 495}
+      - {x: -115, y: 485}
+      - {x: -189, y: 435}
+      - {x: -208, y: 391}
+      - {x: -210, y: 142}
+      - {x: -215, y: -236}
+      - {x: -217, y: -415}
+      - {x: -199, y: -446}
+      - {x: -158, y: -471}
+      - {x: -97, y: -491}
+      - {x: 92, y: -491}
+    - - {x: -164, y: 172}
+      - {x: -145, y: 53}
+      - {x: -63, y: 65}
+      - {x: 61, y: 64}
+      - {x: 144, y: 55}
+      - {x: 161, y: 153}
+      - {x: 167, y: 232}
+      - {x: 113, y: 256}
+      - {x: 49, y: 267}
+      - {x: -40, y: 267}
+      - {x: -115, y: 255}
+      - {x: -169, y: 233}
+    - - {x: -145, y: -423}
+      - {x: -101, y: -449}
+      - {x: 88, y: -451}
+      - {x: 148, y: -422}
+      - {x: 137, y: -342}
+      - {x: 109, y: -373}
+      - {x: 46, y: -387}
+      - {x: -57, y: -383}
+      - {x: -116, y: -368}
+      - {x: -143, y: -344}
+    - - {x: -188, y: -276}
+      - {x: -162, y: -295}
+      - {x: -144, y: -275}
+      - {x: -138, y: -154}
+      - {x: -152, y: 42}
+      - {x: -170, y: 134}
+      - {x: -188, y: 130}
+    - - {x: 147, y: 18}
+      - {x: 139, y: -262}
+      - {x: 159, y: -293}
+      - {x: 186, y: -282}
+      - {x: 190, y: -115}
+      - {x: 188, y: 135}
+      - {x: 170, y: 136}
+    customData: 
+    physicsShape:
+    - - {x: 154, y: -472}
+      - {x: 198, y: -446}
+      - {x: 215, y: -417}
+      - {x: 213, y: -233}
+      - {x: 204, y: 393}
+      - {x: 175, y: 445}
+      - {x: 110, y: 483}
+      - {x: 1, y: 495}
+      - {x: -115, y: 485}
+      - {x: -189, y: 435}
+      - {x: -208, y: 391}
+      - {x: -210, y: 142}
+      - {x: -215, y: -236}
+      - {x: -217, y: -415}
+      - {x: -199, y: -446}
+      - {x: -158, y: -471}
+      - {x: -97, y: -491}
+      - {x: 92, y: -491}
+    - - {x: -164, y: 172}
+      - {x: -145, y: 53}
+      - {x: -63, y: 65}
+      - {x: 61, y: 64}
+      - {x: 144, y: 55}
+      - {x: 161, y: 153}
+      - {x: 167, y: 232}
+      - {x: 113, y: 256}
+      - {x: 49, y: 267}
+      - {x: -40, y: 267}
+      - {x: -115, y: 255}
+      - {x: -169, y: 233}
+    - - {x: -145, y: -423}
+      - {x: -101, y: -449}
+      - {x: 88, y: -451}
+      - {x: 148, y: -422}
+      - {x: 137, y: -342}
+      - {x: 109, y: -373}
+      - {x: 46, y: -387}
+      - {x: -57, y: -383}
+      - {x: -116, y: -368}
+      - {x: -143, y: -344}
+    - - {x: -188, y: -276}
+      - {x: -162, y: -295}
+      - {x: -144, y: -275}
+      - {x: -138, y: -154}
+      - {x: -152, y: 42}
+      - {x: -170, y: 134}
+      - {x: -188, y: 130}
+    - - {x: 147, y: 18}
+      - {x: 139, y: -262}
+      - {x: 159, y: -293}
+      - {x: 186, y: -282}
+      - {x: 190, y: -115}
+      - {x: 188, y: 135}
+      - {x: 170, y: 136}
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 5f751a4a980418f44a351b54d3cda84a, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mustang_Body_02_0: -1378553632495244496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
