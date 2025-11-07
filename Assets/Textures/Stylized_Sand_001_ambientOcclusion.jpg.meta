@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Stylized_Sand_001_ambientOcclusion_0: 1921904476393704443
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

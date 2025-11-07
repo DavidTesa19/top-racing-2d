@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Stylized_Sand_001_height_0: -797580144333114112
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

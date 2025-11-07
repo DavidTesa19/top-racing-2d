@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Mustang_Showcase_01_0: 232445226010056640
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      ford-eu-3_MUS_M_L_83699-1000x667_0: -1377314032397750669
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
