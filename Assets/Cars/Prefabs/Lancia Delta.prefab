@@ -157,6 +157,71 @@ MonoBehaviour:
     textureType: 0
     texture: {fileID: 2800000, guid: fbbb7408837499f4eabfae14711d952c, type: 3}
     sprite: {fileID: 0}
+--- !u!1 &216456567130798901
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 182519949484322453}
+  - component: {fileID: 6554355299239153427}
+  m_Layer: 0
+  m_Name: Wheel_FrontRight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &182519949484322453
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 216456567130798901}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.1825, y: 0.2604, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1359920669675625531}
+  m_Father: {fileID: 2029094220093684886}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6554355299239153427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 216456567130798901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867607089fe46b74286a80c17c70d21f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  position: 1
+  isDrivenWheel: 0
+  isSteeringWheel: 0
+  steeringAngleDeg: 0
+  velocityAtWheel: {x: 0, y: 0}
+  velocityLocal: {x: 0, y: 0}
+  wheelAngularVelocityRad: 0
+  wheelSpeedMs: 0
+  slipAngleDeg: 0
+  slipRatio: 0
+  normalLoad: 0
+  appliedTorque: 0
+  brakeTorque: 0
+  tireForceWorld: {x: 0, y: 0}
+  longitudinalForce: 0
+  lateralForce: 0
+  isLocked: 0
+  showForceGizmos: 1
+  showVelocityGizmos: 1
+  showLoadGizmo: 1
 --- !u!1 &645463817688583481
 GameObject:
   m_ObjectHideFlags: 0
@@ -11869,6 +11934,7 @@ GameObject:
   - component: {fileID: 2786985034124395350}
   - component: {fileID: 3690394376210888567}
   - component: {fileID: 8352164373274929655}
+  - component: {fileID: 2336349012565410475}
   m_Layer: 6
   m_Name: Lancia Delta
   m_TagString: Car
@@ -11905,6 +11971,10 @@ Transform:
   - {fileID: 4461674565422403403}
   - {fileID: 1287033070694812557}
   - {fileID: 3790161631664951164}
+  - {fileID: 7709284278155583792}
+  - {fileID: 182519949484322453}
+  - {fileID: 5094446827822648343}
+  - {fileID: 7369773047750172121}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!212 &7681889055798447811
@@ -11976,7 +12046,7 @@ Rigidbody2D:
   m_UseAutoMass: 0
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.5
+  m_AngularDamping: 0
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: b1ad81152ba25e14db085f7c8500cc97, type: 2}
   m_IncludeLayers:
@@ -12006,6 +12076,10 @@ MonoBehaviour:
   speedometerHandRotation: 0
   speedometerHandRotationStart: 97.5
   speedometerHandRotationEnd: -97.5
+  steerLeftKey: 100
+  steerRightKey: 97
+  accelerateKey: 119
+  brakeKey: 115
 --- !u!114 &9102256219067408565
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12123,12 +12197,15 @@ MonoBehaviour:
   - {fileID: 7186937511919439155, guid: b3dc101763d651641b63a92ea3658020, type: 3}
   nitroPartList:
   - {fileID: 5070479496876739388, guid: 4ad476a00f13a71429cacda1b8eb0f5b, type: 3}
+  differentialPartList:
+  - {fileID: -2241919333727528536, guid: a5b7d789e1031434e8bad0775b30c8bb, type: 3}
   bodyPart: {fileID: 7154397483250686988, guid: 9bfc1226fbae1394480337163c5fc9cf, type: 3}
   enginePart: {fileID: 3558223663698429405, guid: 0cb9bdb34319f404296011178d33a202, type: 3}
   transmissionPart: {fileID: 2872195523248879307, guid: 74e50c24a55729e47881f214f1a3d960, type: 3}
   steeringPart: {fileID: 2261959939106041022, guid: d5b4143497c4aac42aa4c8a2f0e915a9, type: 3}
   wheelsPart: {fileID: 7186937511919439155, guid: b3dc101763d651641b63a92ea3658020, type: 3}
   nitroPart: {fileID: 5070479496876739388, guid: 4ad476a00f13a71429cacda1b8eb0f5b, type: 3}
+  differentialPart: {fileID: -2241919333727528536, guid: a5b7d789e1031434e8bad0775b30c8bb, type: 3}
   nitroTrail: {fileID: 5461562315910387644, guid: 4ad476a00f13a71429cacda1b8eb0f5b, type: 3}
   bodyPartIndex: 0
   enginePartIndex: 0
@@ -12136,6 +12213,7 @@ MonoBehaviour:
   steeringPartIndex: 0
   wheelsPartIndex: 0
   nitroPartIndex: 0
+  differentialPartIndex: 0
   rearLights: {fileID: 4767375381810007224}
   claimedTopSpeed: 220
   claimed0To60: 3.7
@@ -12163,10 +12241,25 @@ MonoBehaviour:
   actualGearRatio: 0
   wheelSpeed: 0
   vehicleAcceleration: 0
+  yawRate: 0
+  sideslipAngleDeg: 0
+  lateralAccelerationG: 0
+  longitudinalAccelerationG: 0
+  combinedGripUsage: 0
+  totalWheelLoadN: 0
+  frontAxleLoadN: 0
+  rearAxleLoadN: 0
+  frontLateralTransferN: 0
+  rearLateralTransferN: 0
   steeringInput: 0
   accelerationInput: 0
   driftApplied: 0
   onRoad: 1
+  usePerWheelPhysics: 1
+  wheelFrontLeft: {fileID: 7709284278155583792}
+  wheelFrontRight: {fileID: 182519949484322453}
+  wheelRearLeft: {fileID: 5094446827822648343}
+  wheelRearRight: {fileID: 7369773047750172121}
   gripFactorActual: 0
   driftSteerAddMultiplier: 2.5
   lateralRatio: 0
@@ -12219,6 +12312,9 @@ MonoBehaviour:
   ackermannLeftWheelAngle: 0
   ackermannRightWheelAngle: 0
   ackermannInputDeadZoneDeg: 0.01
+  steeringTorqueCut: 0.35
+  steeringFrontBiasBoost: 0.15
+  steeringLoadTransferBoost: 0.05
 --- !u!114 &6677575850571924691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12472,6 +12568,263 @@ MonoBehaviour:
   useSemiRealistic: 1
   arcadeModel2D: {fileID: 5653793330932447643}
   semiRealisticModel2D: {fileID: 3690394376210888567}
+--- !u!114 &2336349012565410475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2535718740845548127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbd66b65662d02a43aa36a07003f30f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  existingDebugUI: {fileID: 0}
+  debugUIPrefab: {fileID: 0}
+  uiParentOverride: {fileID: 0}
+  autoCreateOverlay: 1
+  autoCanvasSortingOrder: 5000
+  autoPanelOffset: {x: 24, y: -24}
+  autoPanelSize: {x: 520, y: 640}
+  dontDestroyAutoCanvas: 0
+--- !u!1 &3127727139255955774
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4265235015118167125}
+  - component: {fileID: 8324004581199981471}
+  - component: {fileID: 6476266829284160131}
+  m_Layer: 0
+  m_Name: Visual_Marker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4265235015118167125
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3127727139255955774}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.062000003, y: 0.062000003, z: 0.062000003}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7709284278155583792}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &8324004581199981471
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3127727139255955774}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &6476266829284160131
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3127727139255955774}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &3402331908965292466
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6539948534820799074}
+  - component: {fileID: 4676701871235804661}
+  - component: {fileID: 1577017237180671902}
+  m_Layer: 0
+  m_Name: Visual_Marker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6539948534820799074
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3402331908965292466}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.062000003, y: 0.062000003, z: 0.062000003}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7369773047750172121}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &4676701871235804661
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3402331908965292466}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1577017237180671902
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3402331908965292466}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &3554108609085289464
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5094446827822648343}
+  - component: {fileID: 6871847245235485897}
+  m_Layer: 0
+  m_Name: Wheel_RearLeft
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5094446827822648343
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3554108609085289464}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.1825, y: -0.3596, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4954576890592062091}
+  m_Father: {fileID: 2029094220093684886}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6871847245235485897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3554108609085289464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867607089fe46b74286a80c17c70d21f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  position: 2
+  isDrivenWheel: 0
+  isSteeringWheel: 0
+  steeringAngleDeg: 0
+  velocityAtWheel: {x: 0, y: 0}
+  velocityLocal: {x: 0, y: 0}
+  wheelAngularVelocityRad: 0
+  wheelSpeedMs: 0
+  slipAngleDeg: 0
+  slipRatio: 0
+  normalLoad: 0
+  appliedTorque: 0
+  brakeTorque: 0
+  tireForceWorld: {x: 0, y: 0}
+  longitudinalForce: 0
+  lateralForce: 0
+  isLocked: 0
+  showForceGizmos: 1
+  showVelocityGizmos: 1
+  showLoadGizmo: 1
 --- !u!1 &3717946756589831846
 GameObject:
   m_ObjectHideFlags: 0
@@ -13994,6 +14347,92 @@ Transform:
   - {fileID: 1942779312786883774}
   m_Father: {fileID: 6709090394081434782}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5735150770712907164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1359920669675625531}
+  - component: {fileID: 2527057466379356915}
+  - component: {fileID: 2015807572621400782}
+  m_Layer: 0
+  m_Name: Visual_Marker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1359920669675625531
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5735150770712907164}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.062000003, y: 0.062000003, z: 0.062000003}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 182519949484322453}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &2527057466379356915
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5735150770712907164}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &2015807572621400782
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5735150770712907164}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &5835827985991104577
 GameObject:
   m_ObjectHideFlags: 0
@@ -19003,6 +19442,71 @@ RectTransform:
   m_AnchoredPosition: {x: -281.2, y: -105.25}
   m_SizeDelta: {x: 200, y: 210.5}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &6048407584756311714
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7369773047750172121}
+  - component: {fileID: 2004395715113952806}
+  m_Layer: 0
+  m_Name: Wheel_RearRight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7369773047750172121
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6048407584756311714}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.1825, y: -0.3596, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6539948534820799074}
+  m_Father: {fileID: 2029094220093684886}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2004395715113952806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6048407584756311714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867607089fe46b74286a80c17c70d21f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  position: 3
+  isDrivenWheel: 0
+  isSteeringWheel: 0
+  steeringAngleDeg: 0
+  velocityAtWheel: {x: 0, y: 0}
+  velocityLocal: {x: 0, y: 0}
+  wheelAngularVelocityRad: 0
+  wheelSpeedMs: 0
+  slipAngleDeg: 0
+  slipRatio: 0
+  normalLoad: 0
+  appliedTorque: 0
+  brakeTorque: 0
+  tireForceWorld: {x: 0, y: 0}
+  longitudinalForce: 0
+  lateralForce: 0
+  isLocked: 0
+  showForceGizmos: 1
+  showVelocityGizmos: 1
+  showLoadGizmo: 1
 --- !u!1 &6250433595035278734
 GameObject:
   m_ObjectHideFlags: 0
@@ -25145,6 +25649,92 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
+--- !u!1 &7894703463928966122
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4954576890592062091}
+  - component: {fileID: 7633675234827104897}
+  - component: {fileID: 832305549129453492}
+  m_Layer: 0
+  m_Name: Visual_Marker
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4954576890592062091
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894703463928966122}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.062000003, y: 0.062000003, z: 0.062000003}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5094446827822648343}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7633675234827104897
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894703463928966122}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &832305549129453492
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7894703463928966122}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &8041429137310500728
 GameObject:
   m_ObjectHideFlags: 0
@@ -25743,3 +26333,68 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &8978769028545183815
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7709284278155583792}
+  - component: {fileID: 4373207496108497893}
+  m_Layer: 0
+  m_Name: Wheel_FrontLeft
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7709284278155583792
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8978769028545183815}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.1825, y: 0.2604, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4265235015118167125}
+  m_Father: {fileID: 2029094220093684886}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4373207496108497893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8978769028545183815}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 867607089fe46b74286a80c17c70d21f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  position: 0
+  isDrivenWheel: 0
+  isSteeringWheel: 0
+  steeringAngleDeg: 0
+  velocityAtWheel: {x: 0, y: 0}
+  velocityLocal: {x: 0, y: 0}
+  wheelAngularVelocityRad: 0
+  wheelSpeedMs: 0
+  slipAngleDeg: 0
+  slipRatio: 0
+  normalLoad: 0
+  appliedTorque: 0
+  brakeTorque: 0
+  tireForceWorld: {x: 0, y: 0}
+  longitudinalForce: 0
+  lateralForce: 0
+  isLocked: 0
+  showForceGizmos: 1
+  showVelocityGizmos: 1
+  showLoadGizmo: 1

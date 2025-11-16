@@ -47,7 +47,7 @@ MonoBehaviour:
   carMass: 1340
   driverMass: 80
   massFactor: 1.05
-  totalMass: 0
+  totalMass: 1420
   carLength: 3900
   carWidth: 1770
   carHeight: 1365
@@ -60,6 +60,19 @@ MonoBehaviour:
   lateralArea: 0
   rearPivot: {fileID: 0}
   frontPivot: {fileID: 0}
-  weightDistributionRear: 0
-  wheelbase: 0
+  wheelbase: 2480
+  frontTrackWidth: 1460
+  rearTrackWidth: 1460
+  frontAxlePositionPercent: 42
+  weightDistributionRear: 0.42
   rearAxleDistance: 0
+  momentOfInertia: 1500
+  centerOfGravityX: 0
+  centerOfGravityY: -0.1
+  frontWeightDistribution: 0.5
+  cgHeightForLoadTransfer: 0.35
+  overrideAckermannGeometry: 0
+  ackermannWheelbaseMeters: 2.48
+  ackermannFrontTrackMeters: 1.46
+  ackermannMinTurningRadiusMeters: 6
+  autoSyncAckermannGeometry: 1

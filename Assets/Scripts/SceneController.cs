@@ -237,8 +237,8 @@ public class SceneController : MonoBehaviour
     {
         Destroy(carPhysics.wheelsPart);
         carPhysics.wheelsPartIndex = carPhysics.wheelsPartList.Length - 1;
-        carPhysics.wheelsPart = Instantiate(carPhysics.wheelsPartList[carPhysics.wheelsPartIndex].GetComponent<WheelsPart>());
-        carPhysics.wheelsPart.transform.parent = transform;
+        WheelsPart upgradedPart = Instantiate(carPhysics.wheelsPartList[carPhysics.wheelsPartIndex].GetComponent<WheelsPart>());
+        carPhysics.InstallWheelsPart(upgradedPart);
         bodykitUpgrade.SetActive(true);
         CalculateStats();
         
@@ -248,8 +248,10 @@ public class SceneController : MonoBehaviour
     {
         Destroy(carPhysics.bodyPart);
         carPhysics.bodyPartIndex = carPhysics.bodyPartList.Length - 1;
-        carPhysics.bodyPart = Instantiate(carPhysics.bodyPartList[carPhysics.bodyPartIndex].GetComponent<BodyPart>());
-        carPhysics.bodyPart.transform.parent = transform;
+    carPhysics.bodyPart = Instantiate(carPhysics.bodyPartList[carPhysics.bodyPartIndex].GetComponent<BodyPart>());
+    carPhysics.bodyPart.transform.SetParent(carPhysics.transform);
+        carPhysics.transform.localScale = new Vector3(carPhysics.bodyPart.carLength / 1000f, carPhysics.bodyPart.carLength / 1000f, 1f);
+        carPhysics.RegenerateWheelGeometry(false, true);
         bodykitUpgrade.SetActive(true);
         CalculateStats();
         

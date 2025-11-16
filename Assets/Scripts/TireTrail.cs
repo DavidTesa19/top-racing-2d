@@ -37,7 +37,17 @@ public class TireTrail : MonoBehaviour
         carSurfacePhysics2D = transform.parent.parent.GetComponent<CarSurfacePhysics2D>();
         simulationController = FindAnyObjectByType<SimulationController>();
         sceneController = FindAnyObjectByType<SceneController>();
-        roadLoadCoefficient = sceneController.roadRoadLoadCoefficient;
+
+        if (sceneController != null)
+        {
+            roadLoadCoefficient = sceneController.roadRoadLoadCoefficient;
+            surfaceFrictionCoefficient = sceneController.roadFriction;
+        }
+        else
+        {
+            roadLoadCoefficient = 0.015f;
+            surfaceFrictionCoefficient = 1f;
+        }
     }
 
     // Update is called once per frame
@@ -94,11 +104,16 @@ public class TireTrail : MonoBehaviour
                 dustParticleSystem.Stop();
             }
             carPhysics2D.dirtRoadSFX.mute = true;
-            roadLoadCoefficient = sceneController.roadRoadLoadCoefficient;
-            surfaceFrictionCoefficient = sceneController.roadFriction;
+            if (sceneController != null)
+            {
+                roadLoadCoefficient = sceneController.roadRoadLoadCoefficient;
+                surfaceFrictionCoefficient = sceneController.roadFriction;
+            }
 
 
-            if (timeToSmokeActual > simulationController.timeToSmokeStart || carPhysics2D.wheelTractionForce >= carPhysics2D.maxFrictionForce)
+            float smokeThreshold = simulationController != null ? simulationController.timeToSmokeStart : timeToSmokeStart;
+
+            if (timeToSmokeActual > smokeThreshold || carPhysics2D.wheelTractionForce >= carPhysics2D.maxFrictionForce)
             {
                 tireTrail.emitting = true;
             }
@@ -119,8 +134,11 @@ public class TireTrail : MonoBehaviour
                 dustParticleSystem.Stop();
             }
             carPhysics2D.dirtRoadSFX.mute = true;
-            roadLoadCoefficient = sceneController.woodRoadLoadCoefficient;
-            surfaceFrictionCoefficient = sceneController.woodFriction;
+            if (sceneController != null)
+            {
+                roadLoadCoefficient = sceneController.woodRoadLoadCoefficient;
+                surfaceFrictionCoefficient = sceneController.woodFriction;
+            }
             tireTrail.emitting = false;
             if (dustParticleSystem != null)
             {
@@ -136,8 +154,11 @@ public class TireTrail : MonoBehaviour
     {
         if (collider.tag == "Road" || collider.tag == "Ladder")
         {
-            roadLoadCoefficient = sceneController.grassRoadLoadCoefficient;
-            surfaceFrictionCoefficient = sceneController.grassFriction;
+            if (sceneController != null)
+            {
+                roadLoadCoefficient = sceneController.grassRoadLoadCoefficient;
+                surfaceFrictionCoefficient = sceneController.grassFriction;
+            }
             tireTrail.emitting = true;
             isEmitting = true;
             smokeParticleSystem.Stop();

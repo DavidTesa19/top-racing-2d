@@ -44,10 +44,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5576b27825330e24282ae6f531eba82a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  turnPower: 2.2
-  turnPowerDecreaseFactor: 0.6
+  turnPower: 3.4
+  turnPowerDecreaseFactor: 0.92
   breakingPower: 4000
-  minTurningVelocity: 12
+  minTurningVelocity: 5
   rotationAngle: 0
   noInputSteeringIncrease: 0.3
   brakingPowerMultiplier: 1

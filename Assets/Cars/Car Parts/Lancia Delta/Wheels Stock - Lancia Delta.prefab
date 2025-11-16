@@ -46,13 +46,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   frictionCoefficient: 1.3
   tireAspectRatio: 45
-  tireSideWallHeight: 0
-  tireWidth: 0.205
+  tireSideWallHeight: 0.092250004
+  tireWidth: 205
   rimDiameter: 16
-  rimDiameterMM: 0
-  wheelDiameter: 0
-  staticWheelRadius: 0
-  dynamicWheelRadius: 0
-  tires: []
+  rimDiameterMM: 0.4064
+  wheelDiameter: 0.5909
+  staticWheelRadius: 0.29545
+  dynamicWheelRadius: 0.29545
+  tires:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   wheelRotation: 0
+  autoGenerateWheelGeometry: 1
+  regenerateExistingWheels: 1
+  defaultWheelPrefab: {fileID: 0}
+  perWheelPrefabs: []
+  wheelVisualOffsetMeters: {x: 0, y: 0, z: 0}
+  wheelPrefabScale: {x: 1, y: 1, z: 1}
+  peakSlipAngleDeg: 10
+  peakSlipRatio: 0.12
+  tirePeakMu: 1.1
+  tireSlideMu: 0.85
+  loadSensitivity: 0.15
+  tireStiffness: 15
+  rollingResistanceCoef: 0.012
   carPhysics2D: {fileID: 0}

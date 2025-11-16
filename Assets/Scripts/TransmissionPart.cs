@@ -9,6 +9,7 @@ public class TransmissionPart : MonoBehaviour
     public float drivelineEfficiency;
     public float transmissionTorque;
     public float transmissionTorqueNextGear;
+    public float transmissionTorquePreviousGear;
 
     public float gearShiftUp;
     public float gearShiftDown;
